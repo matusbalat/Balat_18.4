@@ -1,0 +1,127 @@
+/* ===== ZÁKLADNÉ NASTAVENIA ===== */
+
+body {
+    font-size: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+strong, .strong { 
+    font-weight: bold; 
+}
+
+em { 
+    font-style: italic; 
+}
+
+.kontajner {
+    max-width: 65rem;
+    margin: 0 auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* ===== HLAVIČKA ===== */
+
+header {
+    color: #fff;
+}
+
+#header_obal {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: #000;
+}
+
+header .kontajner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav {
+    padding-top: 0.5rem;
+    font-weight: bold;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+header nav a:hover {
+    border-bottom: 1px solid #fff;
+}
+
+.active {
+    color: #0065b3;
+}
+
+#pasik {
+    height: 0.6rem;
+    background-color: #0065b3;
+    width: 100%;
+}
+
+/* ===== NADPIS ===== */
+
+h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+h1 img {
+    height: 2rem;
+    vertical-align: middle;
+}
+
+h1 a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid #000;
+}
+
+/* ===== HLAVNÁ ČASŤ ===== */
+
+main {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    font-size: 1.2rem;
+}
+
+/* ===== PÄTIČKA ===== */
+
+footer {
+    background-color: #dee0e2;
+    padding: 2rem 0;
+}
+
+footer .kontajner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+footer p img {
+    margin-right: 0.5rem;
+}
+
+/* ===== RESPONSIVITA ===== */
+
+@media all and (max-width: 740px) {
+    header .kontajner {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav {
+        padding: 1rem 0;
+    }
+}
